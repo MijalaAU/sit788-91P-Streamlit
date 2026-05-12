@@ -69,46 +69,46 @@ def main():
         )
 
     # --- 2. INPUT FORM ---
-    with st.form("iris_prediction_form"):
+    with st.form("iris_slider_form"):
         st.subheader("Enter Iris Flower Measurements")
-
+        
         col1, col2 = st.columns(2)
 
         with col1:
-            sepal_length = st.number_input(
+            sepal_length = st.slider(
                 "Sepal Length (cm)",
-                min_value=0.0,
-                max_value=10.0,
+                min_value=4.0,
+                max_value=8.0,
                 value=5.1,
                 step=0.1
             )
 
-            sepal_width = st.number_input(
+            sepal_width = st.slider(
                 "Sepal Width (cm)",
-                min_value=0.0,
-                max_value=10.0,
+                min_value=2.0,
+                max_value=4.5,
                 value=3.5,
                 step=0.1
             )
 
         with col2:
-            petal_length = st.number_input(
+            petal_length = st.slider(
                 "Petal Length (cm)",
-                min_value=0.0,
-                max_value=10.0,
+                min_value=1.0,
+                max_value=7.0,
                 value=1.4,
                 step=0.1
             )
 
-            petal_width = st.number_input(
+            petal_width = st.slider(
                 "Petal Width (cm)",
-                min_value=0.0,
-                max_value=10.0,
+                min_value=0.1,
+                max_value=2.5,
                 value=0.2,
                 step=0.1
             )
 
-        submit = st.form_submit_button("🚀 Predict Iris Species")
+        submitted = st.form_submit_button("🚀 Predict Iris Species")
 
     # --- 3. BACKEND LOGIC ---
     if submit:
