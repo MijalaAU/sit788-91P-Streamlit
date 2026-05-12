@@ -112,20 +112,20 @@ def main():
 
     # --- 3. BACKEND LOGIC ---
     if submit:
+
         payload = {
             "Inputs": {
-                "data": [
+                "input1": [
                     {
-                        "Id": 0,
                         "SepalLengthCm": sepal_length,
                         "SepalWidthCm": sepal_width,
                         "PetalLengthCm": petal_length,
                         "PetalWidthCm": petal_width,
-                        "Species": "Iris-setosa"
+                        "Species": ""
                     }
                 ]
             },
-            "GlobalParameters": {}
+            " GlobalParameters ": {}
         }
 
         headers = {
