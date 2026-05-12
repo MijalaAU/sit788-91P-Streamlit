@@ -108,7 +108,7 @@ def main():
                 step=0.1
             )
 
-        submitted = st.form_submit_button("🚀 Predict Iris Species")
+        submit = st.form_submit_button("🚀 Predict Iris Species")
 
     # --- 3. BACKEND LOGIC ---
     if submit:
